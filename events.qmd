@@ -11,6 +11,7 @@ If you know an event which is of interest to the PCIG community, please [get in 
 <div class="narrow-date">
 | Date       | Event     |
 |------------|-----------|
+| November 18, 2026 | Virtual Seminar: **Governance of the Disclosure Avoidance Process** Best Practices for Statistical Agencies, 3–4pm ET, with panelists: Michael Hawes (US Census Bureau) and Donna Miller (Centers for Disease Control and Prevention). This seminar is organized by the Confidentiality and Data Access Committee of the Federal Committee on Statistical Methodology, in partnership with the American Statistical Association’s Committee on Privacy and Confidentiality. <a href="https://amstat.zoom.us/webinar/register/WN__kFQ2D6ETGqbNOf4ZUPQQg" target="_blank">Register here to attend</a>. |
 | November 20, 2026 | 2026 **Charles River Symposium on Privacy** (CRISP), Northeastern University, Boston. More information on <a href="https://bostondataprivacy.github.io/privacy-day.html" target="_blank">their website</a>. Attendance is free, but advance <a href="https://forms.gle/T8KSMGg9vZVPesLw6" target="_blank">registration</a> is requested. |
 | April 1–2, 2027 | 2026/2027 **OpenDP Community Meeting**, Boston (save the date): more information, when available, will be <a href="https://opendp.org/2026-2027-opendp-community-meeting/" target="_blank">posted on their website</a>. |
 </div>
