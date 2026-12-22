@@ -4,58 +4,58 @@ title: "Resources"
 
 Searching for statistical data privacy resources? You’re in the right place. Here we provide a range of resources, from CRAN packages to influential articles.
 
-We are actively looking to update these resources. Please [contact us](/contact.html) if you have suggestions, or [submit a pull request](https://github.com/PrivacyConfidentialityIG/PrivacyConfidentialityIG.github.io/pulls).
+We are actively looking to update these resources. Please <a href = "/contact.html" target = "_blank">contact us</a> if you have suggestions, or <a href = "https://github.com/PrivacyConfidentialityIG/PrivacyConfidentialityIG.github.io/pulls" target = "_blank">submit a pull request</a>.
 
 ## Articles
 
-- [A Statistical Framework for Differential Privacy](https://doi.org/10.1198/jasa.2009.tm08651) (2012) by Larry Wasserman and Shuheng Zhou
-- [Advances and Open Problems in Federated Learning](https://www.nowpublishers.com/article/Details/MAL-083) (2021) by Peter Kairouz et al.
-- [Balancing Data Privacy and Usability in the Federal Statistical System](https://www.pnas.org/doi/full/10.1073/pnas.2104906119) (2022) by V. Joseph Hotz et al.
-- [Disclosure Control and Random Tabular Adjustment](https://nces.ed.gov/FCSM/pdf/G5_Stinner_2018FCSM.pdf) (2018) by Mark Stinner
-- [Federated Learning: Challenges, Methods, and Future Directions](https://ieeexplore.ieee.org/document/9084352) (2020) by Tian Li et al.
-- [How Statisticians Should Grapple with Privacy in a Changing Data Landscape](https://chance.amstat.org/2020/11/changing-data-landscape/) (2020) by Joshua Snoke and Claire McKay Bowen
-- [Policy Impacts of Statistical Uncertainty and Privacy](https://www.science.org/doi/10.1126/science.abq4481) (2022) by Ryan Steed et al.
-- [Privacy-Preserving Data Analysis for the Federal Statistical Agencies](https://cra.org/ccc/wp-content/uploads/sites/2/2015/01/CCCPrivacyTaskForcePaperRevised-FINAL.pdf) (2017) by John Abowd et al.
-- [Statistical Data Privacy: A Song of Privacy and Utility](https://www.annualreviews.org/doi/abs/10.1146/annurev-statistics-033121-112921) (2023) by Aleksandra Slavković and Jeremy Seeman
+- <a href = "https://doi.org/10.1198/jasa.2009.tm08651" target = "_blank">A Statistical Framework for Differential Privacy</a> (2012) by Larry Wasserman and Shuheng Zhou
+- <a href = "https://www.nowpublishers.com/article/Details/MAL-083" target = "_blank">Advances and Open Problems in Federated Learning</a> (2021) by Peter Kairouz et al.
+- <a href = "https://www.pnas.org/doi/full/10.1073/pnas.2104906119" target = "_blank">Balancing Data Privacy and Usability in the Federal Statistical System</a> (2022) by V. Joseph Hotz et al.
+- <a href = "https://nces.ed.gov/FCSM/pdf/G5_Stinner_2018FCSM.pdf" target = "_blank">Disclosure Control and Random Tabular Adjustment</a> (2018) by Mark Stinner
+- <a href = "https://ieeexplore.ieee.org/document/9084352" target = "_blank">Federated Learning: Challenges, Methods, and Future Directions</a> (2020) by Tian Li et al.
+- <a href = "https://chance.amstat.org/2020/11/changing-data-landscape/" target = "_blank">How Statisticians Should Grapple with Privacy in a Changing Data Landscape</a> (2020) by Joshua Snoke and Claire McKay Bowen
+- <a href = "https://www.science.org/doi/10.1126/science.abq4481" target = "_blank">Policy Impacts of Statistical Uncertainty and Privacy</a> (2022) by Ryan Steed et al.
+- <a href = "https://cra.org/ccc/wp-content/uploads/sites/2/2015/01/CCCPrivacyTaskForcePaperRevised-FINAL.pdf" target = "_blank">Privacy-Preserving Data Analysis for the Federal Statistical Agencies</a> (2017) by John Abowd et al.
+- <a href = "https://www.annualreviews.org/doi/abs/10.1146/annurev-statistics-033121-112921" target = "_blank">Statistical Data Privacy: A Song of Privacy and Utility</a> (2023) by Aleksandra Slavković and Jeremy Seeman
 
 ## Books and Book Chapters
 
-- [Statistical Disclosure Control for Survey Data](https://www.sciencedirect.com/science/article/abs/pii/S0169716108000151) (2009) by Chris Skinner
-- [Protecting Your Privacy in a Data-Driven World](https://www.amazon.com/Protecting-Privacy-Data-Driven-Statistical-Reasoning-ebook/dp/B09JM4LTJ7/) (2021) by Claire McKay Bowen
-- [The Complexities of Differential Privacy for Survey Data](https://arxiv.org/pdf/2408.07006) (2026) by Jörg Drechsler and James Bailie
+- <a href = "https://www.sciencedirect.com/science/article/abs/pii/S0169716108000151" target = "_blank">Statistical Disclosure Control for Survey Data</a> (2009) by Chris Skinner
+- <a href = "https://www.amazon.com/Protecting-Privacy-Data-Driven-Statistical-Reasoning-ebook/dp/B09JM4LTJ7/" target = "_blank">Protecting Your Privacy in a Data-Driven World</a> (2021) by Claire McKay Bowen
+- <a href = "https://arxiv.org/pdf/2408.07006" target = "_blank">The Complexities of Differential Privacy for Survey Data</a> (2026) by Jörg Drechsler and James Bailie
 
 ## CRAN (R) Packages
 
-- [acro](https://cran.r-project.org/web/packages/acro/index.html): A Tool for Automating the Statistical Disclosure Control of Research Outputs
-- [AQuadtree](https://cran.r-project.org/web/packages/AQuadtree/index.html): Confidentiality of Spatial Point Data
-- [cellKey](https://cran.r-project.org/web/packages/cellKey/): Consistent Perturbation of Statistical Frequency and Magnitude Tables
-- [diffpriv](https://cran.r-project.org/web/packages/diffpriv/index.html): Easy Differential Privacy
-- [duawranglr](https://cran.r-project.org/web/packages/duawranglr/index.html): Securely Wrangle Dataset According to Data Usage Agreement
-- [easySdcTable](https://cran.r-project.org/web/packages/easySdcTable/index.html): Easy Interface to the Statistical Disclosure Control Package 'sdcTable' Extended with Own Implementation of 'GaussSuppression'
-- [pda](https://cran.r-project.org/web/packages/pda/index.html): Privacy-Preserving Distributed Algorithms
-- [ppmf](https://cran.r-project.org/web/packages/ppmf/index.html): Read Census Privacy Protected Microdata Files
-- [ppmHR](https://cran.r-project.org/web/packages/ppmHR/index.html): Privacy-Protecting Hazard Ratio Estimation in Distributed Data Networks
-- [PPRL](https://cran.r-project.org/web/packages/PPRL/index.html): Privacy Preserving Record Linkage
-- [RegSDC](https://cran.r-project.org/web/packages/RegSDC/index.html): Information Preserving Regression-Based Tools for Statistical Disclosure Control
-- [sdcHierarchies](https://cran.r-project.org/web/packages/sdcHierarchies/index.html): Create and (Interactively) Modify Nested Hierarchies
-- [sdcLog](https://cran.r-project.org/web/packages/sdcLog/index.html): Tools for Statistical Disclosure Control in Research Data Centers
-- [SDCNWay](https://cran.r-project.org/web/packages/SDCNway/index.html): Tools to Evaluate Disclosure Risk
-- [sdcSpatial](https://cran.r-project.org/web/packages/sdcSpatial/index.html): Statistical Disclosure Control for Spatial Data
-- [sdcTable](https://cran.r-project.org/web/packages/sdcTable/index.html): Methods for Statistical Disclosure Control in Tabular Data
-- [synthpop](https://cran.r-project.org/web/packages/synthpop/index.html): Generating Synthetic Versions of Sensitive Microdata for Statistical Disclosure Control
-- [uwedragon](https://cran.r-project.org/web/packages/uwedragon/index.html): Data Research, Access, Governance Network : Statistical Disclosure Control
+- <a href = "https://cran.r-project.org/web/packages/acro/index.html" target = "_blank">acro</a>: A Tool for Automating the Statistical Disclosure Control of Research Outputs
+- <a href = "https://cran.r-project.org/web/packages/AQuadtree/index.html" target = "_blank">AQuadtree</a>: Confidentiality of Spatial Point Data
+- <a href = "https://cran.r-project.org/web/packages/cellKey/" target = "_blank">cellKey</a>: Consistent Perturbation of Statistical Frequency and Magnitude Tables
+- <a href = "https://cran.r-project.org/web/packages/diffpriv/index.html" target = "_blank">diffpriv</a>: Easy Differential Privacy
+- <a href = "https://cran.r-project.org/web/packages/duawranglr/index.html" target = "_blank">duawranglr</a>: Securely Wrangle Dataset According to Data Usage Agreement
+- <a href = "https://cran.r-project.org/web/packages/easySdcTable/index.html" target = "_blank">easySdcTable</a>: Easy Interface to the Statistical Disclosure Control Package 'sdcTable' Extended with Own Implementation of 'GaussSuppression'
+- <a href = "https://cran.r-project.org/web/packages/pda/index.html" target = "_blank">pda</a>: Privacy-Preserving Distributed Algorithms
+- <a href = "https://cran.r-project.org/web/packages/ppmf/index.html" target = "_blank">ppmf</a>: Read Census Privacy Protected Microdata Files
+- <a href = "https://cran.r-project.org/web/packages/ppmHR/index.html" target = "_blank">ppmHR</a>: Privacy-Protecting Hazard Ratio Estimation in Distributed Data Networks
+- <a href = "https://cran.r-project.org/web/packages/PPRL/index.html" target = "_blank">PPRL</a>: Privacy Preserving Record Linkage
+- <a href = "https://cran.r-project.org/web/packages/RegSDC/index.html" target = "_blank">RegSDC</a>: Information Preserving Regression-Based Tools for Statistical Disclosure Control
+- <a href = "https://cran.r-project.org/web/packages/sdcHierarchies/index.html" target = "_blank">sdcHierarchies</a>: Create and (Interactively) Modify Nested Hierarchies
+- <a href = "https://cran.r-project.org/web/packages/sdcLog/index.html" target = "_blank">sdcLog</a>: Tools for Statistical Disclosure Control in Research Data Centers
+- <a href = "https://cran.r-project.org/web/packages/SDCNway/index.html" target = "_blank">SDCNWay</a>: Tools to Evaluate Disclosure Risk
+- <a href = "https://cran.r-project.org/web/packages/sdcSpatial/index.html" target = "_blank">sdcSpatial</a>: Statistical Disclosure Control for Spatial Data
+- <a href = "https://cran.r-project.org/web/packages/sdcTable/index.html" target = "_blank">sdcTable</a>: Methods for Statistical Disclosure Control in Tabular Data
+- <a href = "https://cran.r-project.org/web/packages/synthpop/index.html" target = "_blank">synthpop</a>: Generating Synthetic Versions of Sensitive Microdata for Statistical Disclosure Control
+- <a href = "https://cran.r-project.org/web/packages/uwedragon/index.html" target = "_blank">uwedragon</a>: Data Research, Access, Governance Network : Statistical Disclosure Control
 
 ## Python Packages
 
-- [Google's Differential Privacy Libraries](https://github.com/google/differential-privacy)
-- [Diffprivlib](https://github.com/IBM/differential-privacy-library): General-Purpose Library for Experimenting with, Investigating, and Developing Applications in Differential Privacy
-- [OpenDP](https://github.com/opendp/opendp): The Core Library of Differential Privacy Algorithms Powering the OpenDP Project
-- [PipelineDP](https://github.com/OpenMined/PipelineDP): Python Framework for Applying Differentially Private Aggregations to Large Datasets Using Batch Processing Systems such as Apache Spark, Apache Beam, and More 
-- [PySyft](https://github.com/OpenMined/PySyft): Perform Data Science on Data that Remains in Someone Else's Server
-- [PyDP](https://github.com/OpenMined/PyDP): OpenMined's Python Differential Privacy Library
-- [Tensorflow Privacy](https://github.com/tensorflow/privacy): Library for Training Machine Learning Models with Privacy for Training Data 
-- [Tumult Analytics](https://gitlab.com/tumult-labs/analytics): Tumult Labs' Differential Privacy Library, running on PySpark
+- <a href = "https://github.com/google/differential-privacy" target = "_blank">Google's Differential Privacy Libraries</a>
+- <a href = "https://github.com/IBM/differential-privacy-library" target = "_blank">Diffprivlib</a>: General-Purpose Library for Experimenting with, Investigating, and Developing Applications in Differential Privacy
+- <a href = "https://github.com/opendp/opendp" target = "_blank">OpenDP</a>: The Core Library of Differential Privacy Algorithms Powering the OpenDP Project
+- <a href = "https://github.com/OpenMined/PipelineDP" target = "_blank">PipelineDP</a>: Python Framework for Applying Differentially Private Aggregations to Large Datasets Using Batch Processing Systems such as Apache Spark, Apache Beam, and More 
+- <a href = "https://github.com/OpenMined/PySyft" target = "_blank">PySyft</a>: Perform Data Science on Data that Remains in Someone Else's Server
+- <a href = "https://github.com/OpenMined/PyDP" target = "_blank">PyDP</a>: OpenMined's Python Differential Privacy Library
+- <a href = "https://github.com/tensorflow/privacy" target = "_blank">Tensorflow Privacy</a>: Library for Training Machine Learning Models with Privacy for Training Data 
+- <a href = "https://gitlab.com/tumult-labs/analytics" target = "_blank">Tumult Analytics</a>: Tumult Labs' Differential Privacy Library, running on PySpark
 
 ## Additional Resources
 
-If you have additional resources that you'd like to share on this page, [join our group](https://PrivacyConfidentialityIG.github.io/join.html) and let us know on [our discussion forum](https://github.com/orgs/PrivacyConfidentialityIG/discussions).
+If you have additional resources that you'd like to share on this page, <a href = "https://PrivacyConfidentialityIG.github.io/join.html" target = "_blank">join our group</a> and let us know on <a href = "https://github.com/orgs/PrivacyConfidentialityIG/discussions" target = "_blank">our discussion forum</a>.
