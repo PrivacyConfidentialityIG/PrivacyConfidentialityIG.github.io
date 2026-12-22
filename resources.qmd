@@ -22,6 +22,7 @@ We are actively looking to update these resources. Please [contact us](/contact.
 
 - [Statistical Disclosure Control for Survey Data](https://www.sciencedirect.com/science/article/abs/pii/S0169716108000151) (2009) by Chris Skinner
 - [Protecting Your Privacy in a Data-Driven World](https://www.amazon.com/Protecting-Privacy-Data-Driven-Statistical-Reasoning-ebook/dp/B09JM4LTJ7/) (2021) by Claire McKay Bowen
+- [The Complexities of Differential Privacy for Survey Data](https://arxiv.org/pdf/2408.07006) (2026) by Jörg Drechsler and James Bailie
 
 ## CRAN (R) Packages
 
